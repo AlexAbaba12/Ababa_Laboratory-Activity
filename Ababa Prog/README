@@ -1,0 +1,12 @@
+# Flask GitHub OAuth Login
+
+## Features
+- GitHub OAuth Login
+- Protected Profile Route
+- Secure API Endpoint
+- Logout Functionality
+
+## Installation
+
+```bash
+pip install -r requirements.txt

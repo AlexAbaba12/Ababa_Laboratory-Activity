@@ -1,0 +1,20 @@
+i. What happens when a user accesses /profile without logging in?
+    - If the user access the profile without logging the system blocks access and redirect the user to the login page.
+
+ii. What data is returned after successful login?
+    - Avatar
+    - bio
+    - blog
+    - login
+    - Name
+    - node_id
+    etc..
+
+iii. Why is OAuth considered more secure than traditional Login?
+    - OAuth is considered more secure because users do not share thier passwords directly with the application.
+
+iv. What challenges did you encounter?
+    - The challenges I encounter was the configuring callback urls correctly  and debugging route.
+
+v. What did you learn from this activity?
+    - What I learned in this activity is that OAuth 2.0 works in securing API's and web appliucations.
